@@ -11,3 +11,4 @@ bin           = @["produtils"]
 # Dependencies
 
 requires "nim >= 2.2.12"
+requires "cligen >= 1.11.0"
