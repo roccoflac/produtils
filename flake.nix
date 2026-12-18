@@ -17,9 +17,7 @@
           nimble
           nimlsp
           openssl
-          pcre
-          
-          nimPackages.cligen 
+          pcre 
         ];
       };
     };
