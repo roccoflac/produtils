@@ -18,7 +18,7 @@
                     nimble
                     nimlsp
                     openssl
-                    pcre
+                    pcre2
 
                     # Musl toolchain
                     musl
