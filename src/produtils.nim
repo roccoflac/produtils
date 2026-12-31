@@ -1,5 +1,5 @@
 import std/os
-import bpm/BpmInput
+import bpm/bpm_input
 
 let args = commandLineParams()
 
@@ -11,4 +11,4 @@ elif "key" in args:
     echo "this shi aint implemented yet twin"
 
 else:
-    echo "Usage: produtils bpm"
+    echo "uhh"
